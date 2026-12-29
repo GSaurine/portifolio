@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portifolio/static/css/main.e8fd8fef.css",
-    "main.js": "/portifolio/static/js/main.c6b09e43.js",
+    "main.js": "/portifolio/static/js/main.beed8259.js",
     "static/media/overpass-latin-ext-wght-normal.woff2": "/portifolio/static/media/overpass-latin-ext-wght-normal.6a7c10d42117b390764c.woff2",
     "static/media/overpass-latin-wght-normal.woff2": "/portifolio/static/media/overpass-latin-wght-normal.505916c038c3a3a2a61c.woff2",
     "static/media/overpass-extra-wght-normal.woff2": "/portifolio/static/media/overpass-extra-wght-normal.d1fbca6b39356e563720.woff2",
@@ -10,10 +10,10 @@
     "static/media/overpass-vietnamese-wght-normal.woff2": "/portifolio/static/media/overpass-vietnamese-wght-normal.200da20bd4bb87c27232.woff2",
     "index.html": "/portifolio/index.html",
     "main.e8fd8fef.css.map": "/portifolio/static/css/main.e8fd8fef.css.map",
-    "main.c6b09e43.js.map": "/portifolio/static/js/main.c6b09e43.js.map"
+    "main.beed8259.js.map": "/portifolio/static/js/main.beed8259.js.map"
   },
   "entrypoints": [
     "static/css/main.e8fd8fef.css",
-    "static/js/main.c6b09e43.js"
+    "static/js/main.beed8259.js"
   ]
 }
