@@ -18,9 +18,13 @@ function Station({ project, line, previous, next, onSelect }) {
             {project.site && (
               <a className="button light" href={project.site} target="_blank" rel="noopener noreferrer">Abrir o site</a>
             )}
-            <a className={project.site ? 'link' : 'button light'} href={project.code} target="_blank" rel="noopener noreferrer">
-              Ver o código
-            </a>
+            {project.code ? (
+              <a className={project.site ? 'link' : 'button light'} href={project.code} target="_blank" rel="noopener noreferrer">
+                Ver o código
+              </a>
+            ) : (
+              <span className="private">Código privado</span>
+            )}
           </div>
           <div className="stops">
             <button type="button" disabled={!previous} onClick={() => onSelect(previous.id)}>

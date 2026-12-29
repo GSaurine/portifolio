@@ -12,9 +12,9 @@ const LINKEDIN = 'https://www.linkedin.com/in/gabriel-saurine-37b950279/';
 
 const TECH = [
   ['mobile', 'Flutter, Dart'],
-  ['web', 'React, JavaScript, TypeScript'],
+  ['web', 'React, SvelteKit, JavaScript, TypeScript'],
   ['backend', 'Node.js, Python, C# e .NET, Laravel, MySQL, MariaDB, Docker'],
-  ['desktop', 'Electron'],
+  ['desktop', 'C# com WPF, Electron'],
 ];
 
 const stopsOf = (line) => PROJECTS.filter((project) => project.lines.includes(line));

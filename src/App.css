@@ -49,6 +49,7 @@ h1 { font-size: clamp(44px, 5.2vw, 74px); }
 .station p { max-width: 36em; }
 .station-side { display: flex; flex-direction: column; gap: 22px; }
 .stack { font-weight: 700; color: #ffe08a; }
+.private { border: 2px solid #8593a5; padding: 12px 22px 9px; }
 .stops { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: auto; border-top: 2px solid #46566a; padding-top: 16px; }
 .stops button { font-weight: 700; font-size: 20px; line-height: 1.3; min-height: 48px; }
 .stops button + button { text-align: right; }

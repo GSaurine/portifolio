@@ -23,6 +23,15 @@ export const PROJECTS = [
     site: 'https://gsaurine.github.io/FutStats/',
   },
   {
+    id: 'partypack',
+    repo: 'PartyPack',
+    name: 'PartyPack',
+    lines: ['mobile'],
+    text: 'Quatro jogos de festa em um só celular, sem internet: Quem sou eu, Bomba-relógio, Stop e Wavelength. As regras ficam em Dart puro, separadas das telas e testadas à parte.',
+    stack: ['Flutter', 'Dart', 'Riverpod'],
+    code: `${GITHUB}/PartyPack`,
+  },
+  {
     id: 'lume',
     repo: 'Lume',
     name: 'Lume',
@@ -30,6 +39,14 @@ export const PROJECTS = [
     text: 'Launcher Android minimalista com relógio, favoritos, índice alfabético e busca. Sem contas e sem permissão de internet.',
     stack: ['Flutter', 'Dart', 'Riverpod'],
     code: `${GITHUB}/Lume`,
+  },
+  {
+    id: 'playr',
+    repo: 'playr',
+    name: 'Playr',
+    lines: ['mobile'],
+    text: 'App para marcar jogos de esporte amador no Porto, com lista de espera, check-in por GPS, chat e avaliação entre jogadores. Em desenvolvimento.',
+    stack: ['Flutter', 'Supabase', 'PostgreSQL'],
   },
   {
     id: 'earthquake',
@@ -48,6 +65,15 @@ export const PROJECTS = [
     text: 'Plataforma de orçamentos para obras e reformas que liga clientes, empresas e administradores. Projeto acadêmico feito em dupla.',
     stack: ['Laravel', 'React', 'TypeScript'],
     code: `${GITHUB}/Quoto`,
+  },
+  {
+    id: 'aplai',
+    repo: 'AplAI',
+    name: 'AplAI',
+    lines: ['backend'],
+    text: 'Assistente de candidaturas a emprego que roda no seu próprio computador: avalia as vagas, escreve rascunhos de e-mail e acompanha cada candidatura com a IA que você escolher. Em desenvolvimento.',
+    stack: ['Python', 'FastAPI', 'SvelteKit'],
+    code: `${GITHUB}/AplAI`,
   },
   {
     id: 'mtx',
@@ -87,6 +113,14 @@ export const PROJECTS = [
     code: `${GITHUB}/pedalpattern`,
   },
   {
+    id: 'victorytouches',
+    repo: 'VictoryTouches',
+    name: 'VictoryTouches',
+    lines: ['desktop'],
+    text: 'Editor de elenco para o jogo Inazuma Eleven Victory Road no PC, de uso somente offline. Mostra os jogadores por temporada e edita nível, técnicas e passivas. Projeto de fã, não oficial.',
+    stack: ['C#', '.NET', 'WPF'],
+  },
+  {
     id: 'utilityapp',
     repo: 'UtilityApp',
     name: 'UtilityApp',
@@ -97,8 +131,9 @@ export const PROJECTS = [
   },
 ];
 
+// Projetos sem "code" têm o repositório privado.
 // Repositórios que não devem aparecer em "Outros repositórios".
-export const HIDDEN_REPOS = ['GSaurine', ...PROJECTS.map((p) => p.repo)];
+export const HIDDEN_REPOS = ['GSaurine', 'genoma_app', ...PROJECTS.map((p) => p.repo)];
 
 // Rótulo da linha: [x, y, largura]. Estação: [x, y, texto dx, texto dy, alinhamento].
 export const MAPS = {
@@ -116,6 +151,10 @@ export const MAPS = {
     },
     stations: {
       futstats: [800, 200, 0, -28, 'middle'],
+      partypack: [960, 260, -26, 22, 'end'],
+      playr: [1090, 550, 26, 8, 'start'],
+      aplai: [960, 400, -26, 0, 'end'],
+      victorytouches: [910, 660, -26, 16, 'end'],
       lume: [1090, 390, 26, 8, 'start'],
       earthquake: [1180, 720, 0, 46, 'middle'],
       mtx: [780, 460, 0, -28, 'middle'],
@@ -133,19 +172,23 @@ export const MAPS = {
     font: 15,
     labelHeight: 30,
     lines: {
-      mobile: { d: 'M60 38H230L300 108V370', label: [16, 23, 78] },
+      mobile: { d: 'M60 38H242L300 96V370', label: [16, 23, 78] },
       web: { d: 'M50 228H255', label: [16, 213, 54] },
       backend: { d: 'M190 112V228', label: [145, 84, 90] },
       desktop: { d: 'M60 315H130L180 365V450', label: [16, 300, 82] },
     },
     stations: {
-      futstats: [150, 38, 0, 28, 'middle'],
+      futstats: [130, 38, 0, 28, 'middle'],
+      partypack: [208, 38, -2, 28, 'middle'],
+      playr: [300, 260, 16, 5, 'start'],
+      aplai: [190, 180, -17, 5, 'end'],
+      victorytouches: [180, 385, -17, 5, 'end'],
       lume: [300, 140, 16, 5, 'start'],
       earthquake: [300, 370, 0, 30, 'middle'],
       mtx: [116, 228, 0, -18, 'middle'],
       financeflow: [190, 228, 0, 31, 'middle'],
       portfolio: [255, 228, 0, -18, 'middle'],
-      quoto: [190, 160, -17, 5, 'end'],
+      quoto: [190, 140, -17, 5, 'end'],
       pedalpattern: [130, 315, 17, 0, 'start'],
       utilityapp: [180, 450, 17, 5, 'start'],
     },
