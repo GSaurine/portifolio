@@ -30,6 +30,7 @@ export const PROJECTS = [
     text: 'Quatro jogos de festa em um só celular, sem internet: Quem sou eu, Bomba-relógio, Stop e Wavelength. As regras ficam em Dart puro, separadas das telas e testadas à parte.',
     stack: ['Flutter', 'Dart', 'Riverpod'],
     code: `${GITHUB}/PartyPack`,
+    site: 'https://gsaurine.github.io/PartyPack/',
   },
   {
     id: 'lume',
